@@ -183,13 +183,16 @@ Chrome MV3 extension that switches proxy profiles like a VPN: HTTP/HTTPS/SOCKS4/
 ## 📊 GitHub in 3D
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arpitsingh404&theme=radical" alt="Profile details" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arpitsingh404&theme=radical" alt="Most commit language" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arpitsingh404&theme=radical" alt="Profile details" />
 </p>
 
 <p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arpitsingh404&theme=radical" alt="Most commit language" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arpitsingh404&theme=radical" alt="Repos per language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arpitsingh404&theme=radical&utcOffset=5.5" alt="Productive time" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arpitsingh404&theme=radical&utcOffset=5.5" alt="Productive time" />
 </p>
 
 <p align="center">
