@@ -20,9 +20,9 @@
 
 ## About me
 
-I build tools that do real work: **local-first AI operators, security platforms, Android apps and Windows automation**.
+I build tools that do real work: **local-first AI operators, security platforms, Android apps, web apps and Windows automation**.
 
-- Currently building **InSafeLabs**, **Student Vault** and local-first AI agents.
+- Currently building **InSafeLabs**, **CMS & ED Dawai Directory**, **Student Vault** and local-first AI agents.
 - Interested in offensive security, agentic AI, encrypted local storage and desktop automation.
 - I care about tools that work offline, keep data on the device and explain what they are doing.
 - Everything security-related here is for **authorized testing only**.
@@ -42,6 +42,7 @@ Keep the data local. Make the behavior visible. Test before shipping.
 
 | Project | What it is |
 | --- | --- |
+| [**CMS & ED Dawai Directory**](https://github.com/arpitsingh404/cms) | Hinglish medicine reference app: salts, uses, dosage, side effects, precautions and a prescription (parchi) generator. FastAPI + React. |
 | [**Student Vault**](https://github.com/arpitsingh404/student-vault) | Encrypted, local-first Android vault for documents, reminders and job applications. AES-256-GCM, PIN recovery, encrypted `.svault` files and an on-device assistant. |
 | [**InSafeLabs v2**](https://github.com/arpitsingh404/insafelabs-v2) | Local-first offensive security platform: FastAPI + React, 131 tools, native vulnerability suite, playbooks, VAPT/WAPT workflows and an AI agent. |
 | [**AEGIS**](https://github.com/arpitsingh404/aegis) | Local AI coding agent for Windows: multi-model routing, skills, plan mode, hooks and a terminal UI. |
@@ -116,9 +117,31 @@ Seven live WPF widgets for Windows 11: clock, system, battery, weather, network,
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### CMS & ED Dawai Directory
+Hinglish medicine reference app for salts, uses, dosage, side effects and precautions, plus a prescription (parchi) generator.
+
+`Python` `FastAPI` `React` `Healthcare`
+
+[Repository](https://github.com/arpitsingh404/cms)
+
+</td>
+<td width="50%" valign="top">
+
+### ProxyVPN
+Chrome MV3 extension that switches proxy profiles like a VPN: HTTP/HTTPS/SOCKS4/5, per-profile auth, bypass lists and exit-IP checks.
+
+`JavaScript` `Chrome MV3` `Networking`
+
+[Repository](https://github.com/arpitsingh404/proxyvpn)
+
+</td>
+</tr>
 </table>
 
-**Also open source:** [proxyvpn](https://github.com/arpitsingh404/proxyvpn) — Chrome MV3 proxy-profile switcher (HTTP/HTTPS/SOCKS4/5, auth, bypass lists) · [ai-coding-agent](https://github.com/arpitsingh404/ai-coding-agent) — multi-file agentic coding assistant for VS Code
+**Also open source:** [ai-coding-agent](https://github.com/arpitsingh404/ai-coding-agent) — multi-file agentic coding assistant for VS Code
 
 ## Tech stack
 
@@ -162,7 +185,7 @@ Seven live WPF widgets for Windows 11: clock, system, battery, weather, network,
 
 - Website: [insafelabs.in](https://insafelabs.in)
 - GitHub: [@arpitsingh404](https://github.com/arpitsingh404)
-- Email: [arpitsingh404@proton.me](mailto:arpitsingh404@proton.me)
+- Email: [arpitsingh404@proton.me](mailto:arpitsingh404@proton.me) · [arpu120326@gmail.com](mailto:arpu120326@gmail.com)
 
 I am open to collaborations on **local-first AI, Android apps, security tooling and Windows automation**.
 
